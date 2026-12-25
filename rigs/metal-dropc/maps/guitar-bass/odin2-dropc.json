@@ -1,0 +1,174 @@
+{
+  "name": "odin2-dropc",
+  "role": "guitar",
+  "library": "Odin II (Solemn Tones)",
+  "range": [
+    36,
+    101
+  ],
+  "root": 48,
+  "strings": [
+    [
+      "C",
+      48
+    ],
+    [
+      "G",
+      55
+    ],
+    [
+      "C",
+      60
+    ],
+    [
+      "F",
+      65
+    ],
+    [
+      "A",
+      69
+    ],
+    [
+      "D",
+      74
+    ]
+  ],
+  "frets": 24,
+  "pitch_offset": -12,
+  "label_offset": 0,
+  "pitch_offset_unverified": false,
+  "keyswitches": {
+    "tremolo": 19,
+    "chug": 20,
+    "harmonics": 21,
+    "tapping": 22,
+    "scrapes": 23,
+    "alt_pick": 24,
+    "down_pick": 25,
+    "up_pick": 26,
+    "alt_mute": 27,
+    "down_mute": 28,
+    "up_mute": 29
+  },
+  "slide": null,
+  "legato": null,
+  "palm_mute": {
+    "key": "down_mute",
+    "bands": {
+      "1": [
+        80,
+        112
+      ]
+    },
+    "length": "full",
+    "tag_depth": 1
+  },
+  "tags": {
+    "sus": {
+      "key": "alt_pick",
+      "length": "ring",
+      "band": [
+        82,
+        112
+      ]
+    },
+    "lr": {
+      "key": "alt_pick",
+      "length": "ring",
+      "band": [
+        90,
+        114
+      ]
+    },
+    "f": {
+      "key": "alt_pick",
+      "length": "full",
+      "band": [
+        86,
+        114
+      ]
+    },
+    "st": {
+      "key": "chug",
+      "length": "short",
+      "band": [
+        90,
+        118
+      ]
+    },
+    "lg": {
+      "key": "alt_pick",
+      "length": "legato",
+      "band": [
+        80,
+        104
+      ]
+    },
+    "trem": {
+      "key": "tremolo",
+      "length": "full",
+      "band": [
+        95,
+        118
+      ]
+    },
+    "nh": {
+      "key": "harmonics",
+      "length": "ring",
+      "band": [
+        90,
+        112
+      ]
+    },
+    "tap": {
+      "key": "tapping",
+      "length": "legato",
+      "band": [
+        85,
+        110
+      ]
+    },
+    "am": {
+      "key": "alt_mute",
+      "length": "full",
+      "band": [
+        80,
+        112
+      ]
+    }
+  },
+  "riff_maps": {
+    "odin2-dropc": {
+      "bass_map": "ezbass-modern"
+    },
+    "odin2-low": {
+      "low_string": 36,
+      "bass_map": "ezbass-modern"
+    }
+  },
+  "notes": [
+    "Sounds 12 below the sent note: MEASURED 2026-12-25 by FFT at sent 48-93. Sent 36 sounds C1 (harmonics every 32.7 Hz), sent 48 = C2, the open low string in Drop C.",
+    "MEASURED range 2026-12-25: 36-101 sound, 102 and up silent, 35 and below are keyswitches. From about 94 up the fundamental was not confirmed.",
+    "Two riff maps: odin2-dropc roots on 48 (C2), odin2-low on 36 (C1, for breakdowns). No automatic power chords: write root, fifth and octave.",
+    "Keyswitches are MOMENTARY (plugin parameter NonLatchingKeys=On): hold one key under a whole muted run. Re-pressing it per note, and very short notes, sounded unnatural to the user. 20, 27 and 28 were measured; the other keyswitch names come from the tab-to-reaper skill.",
+    "UNVERIFIED: 'strings' is the user's Drop C shape in sent notes, for chord voicing; the library's own string layout was not read.",
+    "Amped Roots after it flattens velocity: accent with a post-amp volume envelope. Pitch wheel is ignored."
+  ],
+  "sources": [
+    "[M] probe renders and live plugin parameters, 2026-12-25"
+  ],
+  "keyswitch_mode": "momentary",
+  "keyswitch_velocity": 100,
+  "riff_slots": {
+    "tremolo": "tremolo",
+    "staccato": "chug",
+    "nat_harmonic": "harmonics",
+    "tapping": "tapping",
+    "fx": "scrapes",
+    "sustain": "alt_pick",
+    "mute": "down_mute"
+  },
+  "not_sent": {
+    "bends": "30-33 bends, 34-35 slides: names only, behaviour not measured"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "name": "ezbass-modern",
+  "role": "bass",
+  "library": "Toontrack EZbass, Modern (preset Clean DI Pick)",
+  "range": [
+    33,
+    76
+  ],
+  "root": 36,
+  "strings": [
+    [
+      "C",
+      36
+    ],
+    [
+      "G",
+      43
+    ],
+    [
+      "C",
+      48
+    ],
+    [
+      "F",
+      53
+    ]
+  ],
+  "frets": 24,
+  "pitch_offset": -12,
+  "label_offset": 0,
+  "pitch_offset_unverified": false,
+  "keyswitches": {
+    "polyphony": 21,
+    "harmonic": 22,
+    "slap": 23,
+    "down_stroke": 25
+  },
+  "slide": null,
+  "legato": null,
+  "palm_mute": null,
+  "tags": {
+    "f": {
+      "key": null,
+      "length": "full",
+      "band": [
+        88,
+        116
+      ]
+    },
+    "fs": {
+      "key": null,
+      "length": "short",
+      "band": [
+        84,
+        110
+      ]
+    },
+    "lr": {
+      "key": null,
+      "length": "ring",
+      "band": [
+        92,
+        116
+      ]
+    },
+    "hm": {
+      "key": "harmonic",
+      "length": "ring",
+      "band": [
+        90,
+        112
+      ]
+    }
+  },
+  "riff_maps": {
+    "ezbass-modern": {}
+  },
+  "notes": [
+    "Sounds 12 below the sent note: MEASURED 2026-12-25 at sent 48-76; 36 = C1. Playable 33-76 (32 and 77 silent), as the cheat sheet says (A0-E4, C3 = 60).",
+    "harmonic (22, hold) MEASURED: sounds an octave higher. slap (23) and 25 changed nothing on this preset. 21 (polyphony, turns legato off) is from the cheat sheet.",
+    "Without key 21 the bass is monophonic with legato. UNVERIFIED: 'strings' is Drop C (C G C F) in sent notes, for note choice only."
+  ],
+  "sources": [
+    "EZbass Operation Manual.pdf p1 (cheat sheet)",
+    "[M] probe renders, 2026-12-25"
+  ],
+  "keyswitch_mode": "momentary",
+  "keyswitch_velocity": 100,
+  "riff_slots": {
+    "harmonic": "harmonic"
+  },
+  "not_sent": {
+    "press_keys": "26 repeats the last note, 27/28/29 replay it as short muted hits, 31 ends it within 0.2 s (all measured). 30 and 32 had no effect on a held note. The cheat sheet lists loud mute, ghost note, slide down, slide and slide up on 27-32, but its sharps are lost in the PDF text: exact names UNVERIFIED"
+  }
+}

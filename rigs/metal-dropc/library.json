@@ -1,0 +1,106 @@
+{
+ "instruments": {
+  "ezbass-modern": {
+   "role": "bass",
+   "library": "Toontrack EZbass Modern, Clean DI Pick",
+   "maps": {
+    "bass": "ezbass-modern"
+   },
+   "range": [
+    33,
+    76
+   ],
+   "pitch_offset": -12,
+   "articulations": {
+    "polyphony": 21,
+    "harmonic": 22,
+    "slap": 23
+   },
+   "tags": [
+    "pick"
+   ],
+   "notes": "Track bass. Hold the articulation key while the note sounds.",
+   "plugin": "VSTi: EZbass (Toontrack) (2->8ch)"
+  },
+  "ezkeys-grand": {
+   "role": "keys",
+   "library": "Toontrack EZkeys Grand Piano (preset Default)",
+   "range": [
+    21,
+    108
+   ],
+   "pitch_offset": 0,
+   "tags": [
+    "piano"
+   ],
+   "notes": "Track keys. Concert pitch, 20 and 109 play nothing. Fast attack: the choice for ostinatos.",
+   "plugin": "VSTi: EZkeys (Toontrack)"
+  },
+  "fo-bold-brass": {
+   "role": "orchestral",
+   "library": "Kontakt Free Orchestra, Bold Legato Brass",
+   "range": [
+    46,
+    72
+   ],
+   "pitch_offset": 0,
+   "tags": [
+    "brass",
+    "legato",
+    "mono"
+   ],
+   "notes": "Tracks brass, brass mid, brass low. Concert pitch, MONOPHONIC: one voice per track. 45 and 75+ silent, 73-74 almost silent. Dynamics = CC1 (15 to 120 is about 9 dB). Velocity 1-109 = legato, 110-127 = STACCATO (parameter Stac Velocity = 110, measured): keep legato at 75-105. Attack about 0.2 s: start notes slightly early.",
+   "plugin": "VSTi: Kontakt (Native Instruments GmbH) (64 out)"
+  },
+  "fo-sul-tasto": {
+   "role": "orchestral",
+   "library": "Kontakt Free Orchestra, Sul Tasto strings",
+   "range": [
+    28,
+    100
+   ],
+   "pitch_offset": 0,
+   "tags": [
+    "strings",
+    "pad"
+   ],
+   "notes": "Track strings. Concert pitch, polyphonic. 103 and up silent, 101-102 not tested; 24 sounded but its pitch was not confirmed. Dynamics = CC1, velocity has no effect. Attack about 0.5 s: start notes early, not for fast lines.",
+   "plugin": "VSTi: Kontakt (Native Instruments GmbH) (64 out)"
+  },
+  "metal-machine": {
+   "role": "drums",
+   "library": "Toontrack EZdrummer, EZX Metal Machine (preset Basic)",
+   "maps": {
+    "drums": "Metal Machine EZX"
+   },
+   "range": [
+    21,
+    107
+   ],
+   "tags": [
+    "metal",
+    "multiout"
+   ],
+   "notes": "Track drums, 32 channels to DRUM BUS. Every key 21-65, 72-82, 94, 95, 106, 107 was played and sounded. Names from EZX-Keys.pdf. Cymbals: 28 Cym1, 49 Cym2, 30 Cym3, 31 Cym4, 57 Cym5, 32 Cym6, 27 China1, 52 China2, 29 Spock (used as STACK), 55 splash. Muted cymbals: 94 Cym1, 50 Cym2, 95 Cym3, 106 Cym4, 58 Cym5, 107 Cym6; no china or splash choke. 41 second floor tom, tom rimshots 82/80/78/75. 42/44/46 are the GM hats. Outputs: 1 kick, 2 snare, 4 hat, 5 toms, 6 OH, 7 and 9 rooms. The take uses 480 PPQ.",
+   "plugin": "VSTi: EZdrummer (Toontrack) (32 out)"
+  },
+  "odin2-dropc": {
+   "role": "guitar",
+   "library": "Odin II (Solemn Tones)",
+   "maps": {
+    "guitar": "odin2-dropc"
+   },
+   "range": [
+    36,
+    101
+   ],
+   "pitch_offset": -12,
+   "tags": [
+    "rhythm",
+    "dropc"
+   ],
+   "notes": "Tracks git-L and git-R, into Amped Roots. Use map odin2-low for C1 breakdowns. Details in instruments/maps/user/odin2-dropc.json.",
+   "plugin": "VST3i: Odin II (Solemn Tones)"
+  }
+ }
+}
